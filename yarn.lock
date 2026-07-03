@@ -1382,7 +1382,7 @@ __metadata:
     kysely: "npm:0.29.2"
     postgres-array: "npm:3.0.4"
     postgres-date: "npm:2.1.0"
-    postgres-interval: "npm:4.1.0"
+    postgres-interval: "npm:4.0.2"
   peerDependencies:
     "@mikro-orm/core": 7.1.5
   languageName: unknown
@@ -1399,7 +1399,7 @@ __metadata:
     pg-cursor: "npm:2.21.0"
     postgres-array: "npm:3.0.4"
     postgres-date: "npm:2.1.0"
-    postgres-interval: "npm:4.1.0"
+    postgres-interval: "npm:4.0.2"
   peerDependencies:
     "@mikro-orm/core": 7.1.5
   languageName: unknown
@@ -8689,10 +8689,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postgres-interval@npm:4.1.0":
-  version: 4.1.0
-  resolution: "postgres-interval@npm:4.1.0"
-  checksum: 10/8ea0f8b58f9086dd99bcb9efdbd56282b87ff8fdbbae6202a93f822e3047371880e6e4411f987ba5f285e7de38251c820c504c67c0aaee979bbae8fb8f55c41d
+"postgres-interval@npm:4.0.2":
+  version: 4.0.2
+  resolution: "postgres-interval@npm:4.0.2"
+  checksum: 10/8eb7487d24c2752c5bd0798e0039e336ba5814f19a1e60926f9e4ecbbaea85387aa1871175085e90bc2a3bc354c8bfe0ef0b7a162817cff7d4b4714b83f9f1bd
   languageName: node
   linkType: hard
 
